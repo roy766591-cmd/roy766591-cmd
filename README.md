@@ -37,6 +37,8 @@ A student-focused technology community around **coding, AI, digital skills, work
 ### 🪽 Nanhe Pankh
 A social-impact initiative focused on **educational materials, digital literacy, access to digital learning, parent awareness, and better opportunities for underserved children**.
 
+> *“Giving wings to every child's dreams.”*
+
 [LinkedIn](https://www.linkedin.com/company/nanhe-pankh/) · [Instagram](https://www.instagram.com/nanhe.pankh/)
 
 ---
